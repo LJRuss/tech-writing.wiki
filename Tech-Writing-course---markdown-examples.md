@@ -16,3 +16,10 @@ Document text.
 
 Mailto link:
 [laurajcrussell@gmail.com](mailto:laurajcrussell@gmail.com)
+
+### YouTube link
+<div align="left">
+      <a href="[ link to my video ](https://www.youtube.com/watch?v=1ZYbU82GVz4)">
+         <img src="https://img.youtube.com/vi/1ZYbU82GVz4/0.jpg" style="width:100%;">
+      </a>
+</div>
